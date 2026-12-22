@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+.venv_new/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large model file (>100 MB exceeds GitHub's file size limit)
+vanet_model.pkl
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

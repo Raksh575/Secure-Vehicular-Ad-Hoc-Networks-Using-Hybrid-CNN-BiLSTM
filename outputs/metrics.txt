@@ -1,0 +1,6 @@
+Accuracy: 0.544000
+Precision: 0.491124
+Recall: 0.244838
+F1 Score: 0.326772
+ROC-AUC: 0.522000
+MCC: 0.042398
